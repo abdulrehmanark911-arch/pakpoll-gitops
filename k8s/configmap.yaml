@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pakpoll-config
+  namespace: pakpoll
+data:
+  APP_VERSION: "v1.0"
+  GITOPS_TOOL: "ArgoCD Synced"
+  ELECTION_TITLE: "PakPoll - Live Election 2026"
+  CONSTITUENCY: "National Assembly Constituencies (NA-250)"
+  REDIS_HOST: "redis-service"
